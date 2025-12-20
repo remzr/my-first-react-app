@@ -5,11 +5,12 @@ import App from './App.jsx'
 import Greeting from './Greeting.jsx'
 import ContactButtons from "./Buttons.jsx"
 import TestElement from './TestElement.jsx'
+import TodoList from './Challenge-1.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Greeting />
     <ContactButtons />
-    <TestElement />
+    <TodoList />
   </StrictMode>,
 )
